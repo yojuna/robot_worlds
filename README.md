@@ -1,3 +1,5 @@
+
+
 # ROS Gazebo Worlds Collection
 
 Collection of Gazebo ROS Simulation environments from various sources and prepared for testing with different ROS packages. 
@@ -22,6 +24,13 @@ run:
 ./src/robot_worlds/docker/run_docker.sh 
 ```
 
+### Attaching to a running container
+
+To attach to a running container later, use the provided script:
+```
+./src/robot_worlds/docker/attach.sh <container_name>
+```
+
 This opens up a bash terminal in a new preconfigured and sourced ROS2 workspace.
 
 Proceed to build and source your workspace
@@ -43,7 +52,7 @@ handle missing dependencies
 ```
 rosdep install --from-paths src -y --ignore-src
 ```
-or install manually if somethings gets missed.
+or install manually if something's gets missed.
 
 - index for different launch files to be included eventually. 
 
@@ -193,7 +202,7 @@ Most models come with maps.
 ### Custom Factory
  - `export GAZEBO_MODEL_PATH=/home/<user_name>/.gazebo/models/factory/models/`
  - `gazebo factory.model`
- ![Factory](https://github.com/mlherd/gazebo_worlds_models_maps_for_testing_navigation/blob/master/worlds/factory/factory.jpg?raw=true)
+ ![Factory](https://github.com/mlherd/gazebo_worlds_models_for_testing_navigation/blob/master/worlds/factory/factory.jpg?raw=true)
 
 ### Dynamic World
  - A world with 9 dynamic obstacles that randomly move around.
@@ -215,4 +224,3 @@ Most models come with maps.
 ### 10x10 Rooms with Walls
   - Empty room models with different shapes
 ![10x10 rooms](https://raw.githubusercontent.com/mlherd/gazebo_worlds_models_maps_for_testing_navigation/master/worlds/room_with_walls_1/simple_rooms.png)
-
